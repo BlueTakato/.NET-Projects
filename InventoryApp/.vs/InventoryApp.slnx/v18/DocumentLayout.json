@@ -1,0 +1,485 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|c:\\users\\ismae\\source\\repos\\inventoryapp\\inventoryapp\\areas\\identity\\pages\\categories\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|solutionrelative:inventoryapp\\areas\\identity\\pages\\categories\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|c:\\users\\ismae\\source\\repos\\inventoryapp\\inventoryapp\\areas\\identity\\pages\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|solutionrelative:inventoryapp\\areas\\identity\\pages\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|c:\\users\\ismae\\source\\repos\\inventoryapp\\inventoryapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|solutionrelative:inventoryapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|c:\\users\\ismae\\source\\repos\\inventoryapp\\inventoryapp\\data\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|solutionrelative:inventoryapp\\data\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|c:\\users\\ismae\\source\\repos\\inventoryapp\\inventoryapp\\data\\migrations\\20260601102140_addproductcategories.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|solutionrelative:inventoryapp\\data\\migrations\\20260601102140_addproductcategories.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|c:\\users\\ismae\\source\\repos\\inventoryapp\\inventoryapp\\data\\migrations\\00000000000000_createidentityschema.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|solutionrelative:inventoryapp\\data\\migrations\\00000000000000_createidentityschema.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|c:\\users\\ismae\\source\\repos\\inventoryapp\\inventoryapp\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|solutionrelative:inventoryapp\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|c:\\users\\ismae\\source\\repos\\inventoryapp\\inventoryapp\\areas\\identity\\pages\\products\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|solutionrelative:inventoryapp\\areas\\identity\\pages\\products\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|c:\\users\\ismae\\source\\repos\\inventoryapp\\inventoryapp\\areas\\identity\\pages\\products\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|solutionrelative:inventoryapp\\areas\\identity\\pages\\products\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|c:\\users\\ismae\\source\\repos\\inventoryapp\\inventoryapp\\areas\\identity\\pages\\products\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|solutionrelative:inventoryapp\\areas\\identity\\pages\\products\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|c:\\users\\ismae\\source\\repos\\inventoryapp\\inventoryapp\\areas\\identity\\pages\\products\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|solutionrelative:inventoryapp\\areas\\identity\\pages\\products\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|c:\\users\\ismae\\source\\repos\\inventoryapp\\inventoryapp\\areas\\identity\\pages\\categories\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|solutionrelative:inventoryapp\\areas\\identity\\pages\\categories\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|c:\\users\\ismae\\source\\repos\\inventoryapp\\inventoryapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|solutionrelative:inventoryapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|c:\\users\\ismae\\source\\repos\\inventoryapp\\inventoryapp\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|solutionrelative:inventoryapp\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|c:\\users\\ismae\\source\\repos\\inventoryapp\\inventoryapp\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|solutionrelative:inventoryapp\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|c:\\users\\ismae\\source\\repos\\inventoryapp\\inventoryapp\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|solutionrelative:inventoryapp\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|c:\\users\\ismae\\source\\repos\\inventoryapp\\inventoryapp\\pages\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|solutionrelative:inventoryapp\\pages\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|c:\\users\\ismae\\source\\repos\\inventoryapp\\inventoryapp\\areas\\identity\\pages\\categories\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|solutionrelative:inventoryapp\\areas\\identity\\pages\\categories\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|c:\\users\\ismae\\source\\repos\\inventoryapp\\inventoryapp\\areas\\identity\\pages\\categories\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|solutionrelative:inventoryapp\\areas\\identity\\pages\\categories\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|c:\\users\\ismae\\source\\repos\\inventoryapp\\inventoryapp\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|solutionrelative:inventoryapp\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|c:\\users\\ismae\\source\\repos\\inventoryapp\\inventoryapp\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|solutionrelative:inventoryapp\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|c:\\users\\ismae\\source\\repos\\inventoryapp\\inventoryapp\\areas\\identity\\pages\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|solutionrelative:inventoryapp\\areas\\identity\\pages\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|c:\\users\\ismae\\source\\repos\\inventoryapp\\inventoryapp\\areas\\identity\\pages\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|solutionrelative:inventoryapp\\areas\\identity\\pages\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|c:\\users\\ismae\\source\\repos\\inventoryapp\\inventoryapp\\areas\\identity\\pages\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|solutionrelative:inventoryapp\\areas\\identity\\pages\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|c:\\users\\ismae\\source\\repos\\inventoryapp\\inventoryapp\\areas\\identity\\pages\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|solutionrelative:inventoryapp\\areas\\identity\\pages\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|c:\\users\\ismae\\source\\repos\\inventoryapp\\inventoryapp\\areas\\identity\\pages\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|solutionrelative:inventoryapp\\areas\\identity\\pages\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|c:\\users\\ismae\\source\\repos\\inventoryapp\\inventoryapp\\areas\\identity\\pages\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|solutionrelative:inventoryapp\\areas\\identity\\pages\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|c:\\users\\ismae\\source\\repos\\inventoryapp\\inventoryapp\\areas\\identity\\pages\\categories\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|solutionrelative:inventoryapp\\areas\\identity\\pages\\categories\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|c:\\users\\ismae\\source\\repos\\inventoryapp\\inventoryapp\\areas\\identity\\pages\\account\\manage\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F45793C2-158B-F75D-3F78-7DD5691D780F}|InventoryApp\\InventoryApp.csproj|solutionrelative:inventoryapp\\areas\\identity\\pages\\account\\manage\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20260601102140_AddProductCategories.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Data\\Migrations\\20260601102140_AddProductCategories.Designer.cs",
+              "RelativeDocumentMoniker": "InventoryApp\\Data\\Migrations\\20260601102140_AddProductCategories.Designer.cs",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Data\\Migrations\\20260601102140_AddProductCategories.Designer.cs",
+              "RelativeToolTip": "InventoryApp\\Data\\Migrations\\20260601102140_AddProductCategories.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T10:24:50.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "00000000000000_CreateIdentitySchema.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Data\\Migrations\\00000000000000_CreateIdentitySchema.Designer.cs",
+              "RelativeDocumentMoniker": "InventoryApp\\Data\\Migrations\\00000000000000_CreateIdentitySchema.Designer.cs",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Data\\Migrations\\00000000000000_CreateIdentitySchema.Designer.cs",
+              "RelativeToolTip": "InventoryApp\\Data\\Migrations\\00000000000000_CreateIdentitySchema.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T10:24:44.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Program.cs",
+              "RelativeDocumentMoniker": "InventoryApp\\Program.cs",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Program.cs",
+              "RelativeToolTip": "InventoryApp\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T09:56:20.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Products\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "InventoryApp\\Areas\\Identity\\Pages\\Products\\Create.cshtml.cs",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Products\\Create.cshtml.cs",
+              "RelativeToolTip": "InventoryApp\\Areas\\Identity\\Pages\\Products\\Create.cshtml.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAMwBAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T10:24:41.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Categories\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "InventoryApp\\Areas\\Identity\\Pages\\Categories\\Create.cshtml.cs",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Categories\\Create.cshtml.cs",
+              "RelativeToolTip": "InventoryApp\\Areas\\Identity\\Pages\\Categories\\Create.cshtml.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAewA8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T09:29:20.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Categories\\Create.cshtml",
+              "RelativeDocumentMoniker": "InventoryApp\\Areas\\Identity\\Pages\\Categories\\Create.cshtml",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Categories\\Create.cshtml",
+              "RelativeToolTip": "InventoryApp\\Areas\\Identity\\Pages\\Categories\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-08T09:28:46.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Data\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "InventoryApp\\Data\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Data\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "InventoryApp\\Data\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T10:24:54.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Products\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "InventoryApp\\Areas\\Identity\\Pages\\Products\\Delete.cshtml.cs",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Products\\Delete.cshtml.cs",
+              "RelativeToolTip": "InventoryApp\\Areas\\Identity\\Pages\\Products\\Delete.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAewA0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T09:33:58.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Products\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "InventoryApp\\Areas\\Identity\\Pages\\Products\\Edit.cshtml.cs",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Products\\Edit.cshtml.cs",
+              "RelativeToolTip": "InventoryApp\\Areas\\Identity\\Pages\\Products\\Edit.cshtml.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAewA4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T09:47:40.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Products\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "InventoryApp\\Areas\\Identity\\Pages\\Products\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Products\\Index.cshtml.cs",
+              "RelativeToolTip": "InventoryApp\\Areas\\Identity\\Pages\\Products\\Index.cshtml.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAewA4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T10:19:16.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "InventoryApp\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "InventoryApp\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T10:00:55.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Categories\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "InventoryApp\\Areas\\Identity\\Pages\\Categories\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Categories\\Index.cshtml.cs",
+              "RelativeToolTip": "InventoryApp\\Areas\\Identity\\Pages\\Categories\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T09:42:58.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "InventoryApp\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Models\\Product.cs",
+              "RelativeToolTip": "InventoryApp\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T10:21:07.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "InventoryApp\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Models\\Category.cs",
+              "RelativeToolTip": "InventoryApp\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T09:56:29.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "InventoryApp\\Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "InventoryApp\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T10:09:11.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "InventoryApp\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "InventoryApp\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-02T09:55:40.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Pages\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "InventoryApp\\Pages\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Pages\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "InventoryApp\\Pages\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-10T10:10:10.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Categories\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "InventoryApp\\Areas\\Identity\\Pages\\Categories\\Edit.cshtml.cs",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Categories\\Edit.cshtml.cs",
+              "RelativeToolTip": "InventoryApp\\Areas\\Identity\\Pages\\Categories\\Edit.cshtml.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAoAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T09:56:13.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Categories\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "InventoryApp\\Areas\\Identity\\Pages\\Categories\\Delete.cshtml.cs",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Categories\\Delete.cshtml.cs",
+              "RelativeToolTip": "InventoryApp\\Areas\\Identity\\Pages\\Categories\\Delete.cshtml.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAoAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T10:08:46.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "InventoryApp\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeToolTip": "InventoryApp\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAgwHYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T10:15:16.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "InventoryApp\\Areas\\Identity\\Pages\\Products\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Products\\Index.cshtml",
+              "RelativeToolTip": "InventoryApp\\Areas\\Identity\\Pages\\Products\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAB0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-08T10:18:57.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "InventoryApp\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Pages\\Index.cshtml",
+              "RelativeToolTip": "InventoryApp\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-10T09:15:21.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Products\\Edit.cshtml",
+              "RelativeDocumentMoniker": "InventoryApp\\Areas\\Identity\\Pages\\Products\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Products\\Edit.cshtml",
+              "RelativeToolTip": "InventoryApp\\Areas\\Identity\\Pages\\Products\\Edit.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABcAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-09T09:46:40.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "InventoryApp\\Areas\\Identity\\Pages\\Products\\Create.cshtml",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Products\\Create.cshtml",
+              "RelativeToolTip": "InventoryApp\\Areas\\Identity\\Pages\\Products\\Create.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-08T10:24:39.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Categories\\Edit.cshtml",
+              "RelativeDocumentMoniker": "InventoryApp\\Areas\\Identity\\Pages\\Categories\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Categories\\Edit.cshtml",
+              "RelativeToolTip": "InventoryApp\\Areas\\Identity\\Pages\\Categories\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-08T09:56:04.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Products\\Delete.cshtml",
+              "RelativeDocumentMoniker": "InventoryApp\\Areas\\Identity\\Pages\\Products\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Products\\Delete.cshtml",
+              "RelativeToolTip": "InventoryApp\\Areas\\Identity\\Pages\\Products\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-09T09:32:45.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Categories\\Index.cshtml",
+              "RelativeDocumentMoniker": "InventoryApp\\Areas\\Identity\\Pages\\Categories\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Categories\\Index.cshtml",
+              "RelativeToolTip": "InventoryApp\\Areas\\Identity\\Pages\\Categories\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-02T09:42:38.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Categories\\Delete.cshtml",
+              "RelativeDocumentMoniker": "InventoryApp\\Areas\\Identity\\Pages\\Categories\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Categories\\Delete.cshtml",
+              "RelativeToolTip": "InventoryApp\\Areas\\Identity\\Pages\\Categories\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-08T10:08:40.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Account\\Manage\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "InventoryApp\\Areas\\Identity\\Pages\\Account\\Manage\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\InventoryApp\\InventoryApp\\Areas\\Identity\\Pages\\Account\\Manage\\_Layout.cshtml",
+              "RelativeToolTip": "InventoryApp\\Areas\\Identity\\Pages\\Account\\Manage\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-02T09:57:13.585Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

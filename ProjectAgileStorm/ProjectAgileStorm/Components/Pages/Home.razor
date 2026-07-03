@@ -1,0 +1,100 @@
+﻿@page "/"
+@using Microsoft.AspNetCore.Authorization
+@using ProjectAgileStorm.Components.Shared
+@using ProjectAgileStorm.Models
+@attribute [Authorize]
+@inject NavigationManager NavManager
+
+<PageTitle>Agile Storm Dashboard</PageTitle>
+
+<div class="container mt-4">
+    <div class="row mb-4">
+        <h1 class="display-4">My Rooms</h1>
+    </div>
+    <div class="row mb-4 col-md-4 text-end">
+        <button class="btn btn-primary" @onclick="ShowCreateModal">Create Room</button>
+    </div>
+
+    
+
+    @* --- Buscador de salas integrado ---*@
+    <div class="card bg-light mb-4">
+        <div class="card-body">
+            <h5 class="card-title">Have a invitation code?</h5>
+            <div class="d-flex gap-3">
+                <input type="text" class="form-control" @bind="searchCode" placeholder="Enter invitation code..." />
+                <button class="btn btn-success" @onclick="JoinRoom">Join Room</button>
+            </div>
+        </div>
+    </div>
+    @* --- Buscador de salas integrado ---*@
+
+    <div class="row">
+        @if (userRooms.Any())
+        {
+            @foreach(var room in userRooms)
+            {
+                <div class="col-md-4">
+                    <RoomCard 
+                        RoomName="@room.Name" 
+                        Code="@room.Name" 
+                        CreationDate="@room.CreationDate" 
+                    />
+                </div>
+            }
+        }
+        else
+        {
+            <div class="alert alert-info">
+                <p>No rooms found. Create a new room to get started.</p>
+            </div>
+        }
+    </div>
+
+</div>
+
+@inject AuthenticationStateProvider AuthStateProvider
+
+<PageTitle>Agile Storm Board</PageTitle>
+
+@if(userDisplayName != null)
+{
+    <h1>Welcome to estimation session, @userDisplayName!</h1>
+}
+@code{
+    private List<Room> userRooms = new List<Room>();
+    private string searchCode = string.Empty;
+
+    private string? userDisplayName;
+
+    protected override async Task OnInitializedAsync()
+    {
+        var authState = await AuthStateProvider.GetAuthenticationStateAsync();
+        var user = authState.User;
+        if (user.Identity is { IsAuthenticated: true })
+        {
+            userDisplayName = user.Identity.Name;
+        }
+    }
+
+    protected override void OnInitialized()
+    {
+        base.OnInitialized();
+        userRooms.Add(new Room { Name = "Room 1", ConnectionCode = "AZ-123", CreationDate = DateTime.Now});
+        userRooms.Add(new Room { Name = "Room 2", ConnectionCode = "ZA-321", CreationDate = DateTime.Now.AddDays(-2) });
+    }
+
+    private void ShowCreateModal()
+    {
+        // Logic to show the modal for creating a new room
+    }
+
+    private void JoinRoom()
+    {
+        if (!string.IsNullOrWhiteSpace(searchCode))
+        {
+            // Logic to join the room using the searchCode
+            NavManager.NavigateTo($"/poker-board/{searchCode}");
+        }
+    }
+}

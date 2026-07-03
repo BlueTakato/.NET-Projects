@@ -1,0 +1,18 @@
+﻿<div class="card shadow-sm mb-3" style="width: 18rem;">
+    <div class="card-body">
+        <h5 class="card-title">@RoomName</h5>
+        <h6 class="card-subtitle mb-2 text-muted">Code: <span class="badge bg-primary">@Code</span></h6>
+        <p class="card-text">Created on: @CreationDate.ToShortDateString()</p>
+        <a href="/poker-board/@Code" class="btn btn-outline-success w-100">Join Room</a>
+    </div>
+</div>
+
+@code {
+    [Parameter]
+    public string RoomName { get; set; } = string.Empty;
+    [Parameter]
+    public string Code { get; set; } = string.Empty;
+    [Parameter]
+    public DateTime CreationDate { get; set; }
+
+}

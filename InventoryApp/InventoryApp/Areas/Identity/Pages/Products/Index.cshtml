@@ -1,0 +1,84 @@
+﻿@page
+@model InventoryApp.Areas.Identity.Pages.Products.IndexModel
+@{
+    ViewData["Title"] = "Categories";
+}
+
+<div class="container p-3">
+    <div class="row pt-4">
+        <div class="col-6">
+            <h2 class="text-primary">Products List</h2>
+        </div>
+        <div class="col text-end">
+            <a asp-page="./Create" class="btn btn-primary"><i class="bi bi-plus-circle"></i> Create New Product</a>
+        </div>
+    </div>
+
+    <div class="row my-3">
+        <div class="col-12">
+            <form method="get">
+                <div class="form-group">
+                    <label asp-for="SearchName"> Filter Name</label>
+                    <input asp-for="SearchName" class="form-control" />
+                </div>
+                <div class="form-group">
+                    <label asp-for="SearchCategory"> Filter Category</label>
+                    <select asp-for="SearchCategory" asp-items="Model.CategoryList" class="form-control">
+                        <option value="">Select a category</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary my-3">Search</button>
+                <a asp-page="./Index" class="btn btn-secondary my-3">Clear Filter</a>
+            </form>
+        </div>
+
+        <h5 class="text-bg-secondary">Total Products: @Model.Products.Count()</h5>
+        @if (Model.LowStockProducts > 0)
+        {
+            <h5 class="alert alert-warning d-flex align-items-center mt-3" role="alert">
+                <i class="bi bi-exclamation-diamond-fill me-2 fs-4"></i> Low Stock Products: @Model.LowStockProducts</h5>
+        }
+    </div>
+
+    <br />
+    @if(Model.Products.Count() > 0)
+    {
+        <table class="table table-bordered table table-striped" style="width: 100%">
+            <thead>
+                <tr>
+                    <th>Id</th>
+                    <th>Name</th>
+                    <th>Category</th>
+                    <th>Price</th>
+                    <th>Stock</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach(var product in Model.Products)
+                {
+                    <tr>
+                        <td>@product.Id</td>
+                        <td>@product.Name</td>
+                        <td>@product.Category?.Name</td>
+                        <td>@product.Price</td>
+                        <td>@product.Stock
+                        @if (product.Stock <= 5)
+                        {
+                            <span class="badge bg-danger ms-2">Low Stock</span>
+                        }
+                        </td>
+                        <td>
+                            <a asp-page="./Edit" asp-route-id="@product.Id" class="btn btn-sm btn-outline-primary">Edit</a>
+                            <a asp-page="./Delete" asp-route-id="@product.Id" class="btn btn-sm btn-outline-danger">Delete</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+    else
+    {
+        <p>No products found.</p>
+    }
+</div>

@@ -1,0 +1,25 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="container">
+    <div class="p-5 mb-4 bg-light rounded-3 border mt-5">
+        <h1 class="diplay-5 fw-bold text-primary"> Welcome HelpDeskPro</h1>
+        <p class="fs-4">
+            Your one-stop solution for efficient IT support and ticket management.
+            Streamline your help desk operations with our user-friendly platform designed to enhance communication,
+            track issues, and ensure timely resolutions. Experience seamless support like never before with HelpDeskPro.
+        </p>
+        <hr class="my-4" />
+        @if (!User.Identity.IsAuthenticated)
+        {
+            <p class="fs-5">To get started, please log in or register an account.</p>
+            <a asp-area="Identity" asp-page="/Account/Register" class="btn btn-primary btn-lg">Register</a>
+            <a asp-area="Identity" asp-page="/Account/Login" class="btn btn-primary btn-lg">Login</a>
+        }
+        else
+        {
+            <a asp-controller="Tickets" asp-action="Index" class="btn btn-primary btn-lg">View Tickets</a>
+        }
+    </div>
+</div>

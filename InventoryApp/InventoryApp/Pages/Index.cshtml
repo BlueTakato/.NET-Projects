@@ -1,0 +1,41 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<div class="container m-5">
+    <div class="p-5 mb-4 bg-light rounded-3">
+        <h1 class="display-4">Welcome to the Inventory App</h1>
+        <p class="lead">Manage your products efficiently with our easy-to-use inventory management system.</p>
+    </div>
+    <hr class="my-4">
+    <div class="d-flex gap-3">
+        <a asp-area="Identity" asp-page="/Products/Index" class="btn btn-primary">View Products</a>
+        <a asp-area="Identity" asp-page="/Categories/Index" class="btn btn-secondary">View Categories</a>
+    </div>
+
+    <div class="row text-center mt-5">
+        <div class="col-md-4">
+            <div class="card border-0">
+                <i class="bi bi-lightning-charge fs-1 text-warning"></i>
+                <h3 class="mt-2">Fast & Efficient</h3>
+                <p class="card-text">Our app helps you manage your inventory quickly and easily.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card border-0">
+                <i class="bi bi-shield-check fs-1 text-success"></i>
+                <h3 class="mt-2">Secure & Reliable</h3>
+                <p class="card-text">Your data is safe with our robust security measures.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card border-0">
+                <i class="bi bi-gear fs-1 text-info"></i>
+                <h3 class="mt-2">Easy to Use</h3>
+                <p class="card-text">Our intuitive interface makes inventory management a breeze.</p>
+            </div>
+        </div>
+    </div>
+</div>

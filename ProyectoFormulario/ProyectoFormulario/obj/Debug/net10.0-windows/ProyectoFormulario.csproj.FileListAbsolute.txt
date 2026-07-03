@@ -1,0 +1,16 @@
+C:\Users\ismae\source\repos\ProyectoFormulario\ProyectoFormulario\bin\Debug\net10.0-windows\ProyectoFormulario.exe
+C:\Users\ismae\source\repos\ProyectoFormulario\ProyectoFormulario\bin\Debug\net10.0-windows\ProyectoFormulario.deps.json
+C:\Users\ismae\source\repos\ProyectoFormulario\ProyectoFormulario\bin\Debug\net10.0-windows\ProyectoFormulario.runtimeconfig.json
+C:\Users\ismae\source\repos\ProyectoFormulario\ProyectoFormulario\bin\Debug\net10.0-windows\ProyectoFormulario.dll
+C:\Users\ismae\source\repos\ProyectoFormulario\ProyectoFormulario\bin\Debug\net10.0-windows\ProyectoFormulario.pdb
+C:\Users\ismae\source\repos\ProyectoFormulario\ProyectoFormulario\obj\Debug\net10.0-windows\ProyectoFormulario.Form1.resources
+C:\Users\ismae\source\repos\ProyectoFormulario\ProyectoFormulario\obj\Debug\net10.0-windows\ProyectoFormulario.csproj.GenerateResource.cache
+C:\Users\ismae\source\repos\ProyectoFormulario\ProyectoFormulario\obj\Debug\net10.0-windows\ProyectoFormulario.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ismae\source\repos\ProyectoFormulario\ProyectoFormulario\obj\Debug\net10.0-windows\ProyectoFormulario.AssemblyInfoInputs.cache
+C:\Users\ismae\source\repos\ProyectoFormulario\ProyectoFormulario\obj\Debug\net10.0-windows\ProyectoFormulario.AssemblyInfo.cs
+C:\Users\ismae\source\repos\ProyectoFormulario\ProyectoFormulario\obj\Debug\net10.0-windows\ProyectoFormulario.csproj.CoreCompileInputs.cache
+C:\Users\ismae\source\repos\ProyectoFormulario\ProyectoFormulario\obj\Debug\net10.0-windows\ProyectoFormulario.dll
+C:\Users\ismae\source\repos\ProyectoFormulario\ProyectoFormulario\obj\Debug\net10.0-windows\refint\ProyectoFormulario.dll
+C:\Users\ismae\source\repos\ProyectoFormulario\ProyectoFormulario\obj\Debug\net10.0-windows\ProyectoFormulario.pdb
+C:\Users\ismae\source\repos\ProyectoFormulario\ProyectoFormulario\obj\Debug\net10.0-windows\ProyectoFormulario.genruntimeconfig.cache
+C:\Users\ismae\source\repos\ProyectoFormulario\ProyectoFormulario\obj\Debug\net10.0-windows\ref\ProyectoFormulario.dll

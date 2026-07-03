@@ -1,0 +1,100 @@
+﻿@page
+@model InventoryApp.Areas.Identity.Pages.Products.CreateModel
+@{
+    ViewData["Tittle"] = "Create Product";
+}
+
+<div class="container p-3">
+    <div class="row pt-4">
+        <div class="col-6">
+            <h2 class="text-primary">Create Category</h2>
+            <hr />
+        </div>
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="mb-3">
+                <label asp-for="Product.Name" class="form-label"></label>
+                <input asp-for="Product.Name" class="form-control" />
+                <span asp-validation-for="Product.Name" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="Product.Price" class="form-label"></label>
+                <input asp-for="Product.Price" class="form-control" />
+                <span asp-validation-for="Product.Price" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="Product.Stock" class="form-label"></label>
+                <input asp-for="Product.Stock" class="form-control" />
+                <span asp-validation-for="Product.Stock" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label for="categoryInput" class="form-label">Category</label>
+                <input list="categoriesList" id="categoryInput" class="form-control" placeholder="Type to filter or select..." />
+                <datalist id="categoriesList">
+                    @foreach(var c in Model.Categories ?? Enumerable.Empty<InventoryApp.Models.Category>())
+                    {
+                        <option data-id="@c.Id" value="@c.Name"></option>
+                    }
+                </datalist>
+                <input asp-for="Product.CategoryId" type="hidden" id="Product_CategoryId" />
+            </div>
+
+            <div class="row">
+                <div class="col-6">
+                    <button type="submit" class="btn btn-primary">Create Product</button>
+                </div>
+
+                <div class="col-6">
+                    <a asp-page="Index" class="btn btn-secondary">Back to List</a>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts{
+    @*Habilitar validación del lado del cliente sin necesidad de recargar la página*@
+
+    <partial name="_ValidationScriptsPartial" />
+
+    <script>
+        (function(){
+            const input = document.getElementById('categoryInput');
+            const datalist = document.getElementById('categoriesList');
+            const hidden = document.getElementById('Product_CategoryId');
+
+            function syncHiddenByName(name){
+                if(!name){ hidden.value = ''; return; }
+                const options = datalist.querySelectorAll('option');
+                for(const opt of options){
+                    if(opt.value === name){
+                        hidden.value = opt.getAttribute('data-id') || '';
+                        return;
+                    }
+                }
+                // If no exact match, clear hidden (user can submit new category name separately if you support that)
+                hidden.value = '';
+            }
+
+            // When user selects from datalist or types exact name
+            input.addEventListener('input', function(e){
+                syncHiddenByName(e.target.value);
+            });
+
+            // On load, if server prepopulated Product.CategoryId, set input value
+            document.addEventListener('DOMContentLoaded', function(){
+                const currentId = hidden.value;
+                if(currentId){
+                    const options = datalist.querySelectorAll('option');
+                    for(const opt of options){
+                        if(opt.getAttribute('data-id') === currentId){
+                            input.value = opt.value;
+                            break;
+                        }
+                    }
+                }
+            });
+        })();
+    </script>
+}

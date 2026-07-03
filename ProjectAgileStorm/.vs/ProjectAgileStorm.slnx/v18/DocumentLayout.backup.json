@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ismae\\source\\repos\\ProjectAgileStorm\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A674CAB3-135B-47D9-A26C-31DB0E992B85}|ProjectAgileStorm\\ProjectAgileStorm.csproj|c:\\users\\ismae\\source\\repos\\projectagilestorm\\projectagilestorm\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A674CAB3-135B-47D9-A26C-31DB0E992B85}|ProjectAgileStorm\\ProjectAgileStorm.csproj|solutionrelative:projectagilestorm\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A674CAB3-135B-47D9-A26C-31DB0E992B85}|ProjectAgileStorm\\ProjectAgileStorm.csproj|c:\\users\\ismae\\source\\repos\\projectagilestorm\\projectagilestorm\\components\\shared\\roomcard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A674CAB3-135B-47D9-A26C-31DB0E992B85}|ProjectAgileStorm\\ProjectAgileStorm.csproj|solutionrelative:projectagilestorm\\components\\shared\\roomcard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A674CAB3-135B-47D9-A26C-31DB0E992B85}|ProjectAgileStorm\\ProjectAgileStorm.csproj|c:\\users\\ismae\\source\\repos\\projectagilestorm\\projectagilestorm\\models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A674CAB3-135B-47D9-A26C-31DB0E992B85}|ProjectAgileStorm\\ProjectAgileStorm.csproj|solutionrelative:projectagilestorm\\models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A674CAB3-135B-47D9-A26C-31DB0E992B85}|ProjectAgileStorm\\ProjectAgileStorm.csproj|c:\\users\\ismae\\source\\repos\\projectagilestorm\\projectagilestorm\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A674CAB3-135B-47D9-A26C-31DB0E992B85}|ProjectAgileStorm\\ProjectAgileStorm.csproj|solutionrelative:projectagilestorm\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ismae\\source\\repos\\ProjectAgileStorm\\ProjectAgileStorm\\Data\\Migrations\\20260619093422_TablesAgile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ProjectAgileStorm\\Data\\Migrations\\20260619093422_TablesAgile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A674CAB3-135B-47D9-A26C-31DB0E992B85}|ProjectAgileStorm\\ProjectAgileStorm.csproj|c:\\users\\ismae\\source\\repos\\projectagilestorm\\projectagilestorm\\models\\vote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A674CAB3-135B-47D9-A26C-31DB0E992B85}|ProjectAgileStorm\\ProjectAgileStorm.csproj|solutionrelative:projectagilestorm\\models\\vote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A674CAB3-135B-47D9-A26C-31DB0E992B85}|ProjectAgileStorm\\ProjectAgileStorm.csproj|c:\\users\\ismae\\source\\repos\\projectagilestorm\\projectagilestorm\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A674CAB3-135B-47D9-A26C-31DB0E992B85}|ProjectAgileStorm\\ProjectAgileStorm.csproj|solutionrelative:projectagilestorm\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A674CAB3-135B-47D9-A26C-31DB0E992B85}|ProjectAgileStorm\\ProjectAgileStorm.csproj|c:\\users\\ismae\\source\\repos\\projectagilestorm\\projectagilestorm\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A674CAB3-135B-47D9-A26C-31DB0E992B85}|ProjectAgileStorm\\ProjectAgileStorm.csproj|solutionrelative:projectagilestorm\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A674CAB3-135B-47D9-A26C-31DB0E992B85}|ProjectAgileStorm\\ProjectAgileStorm.csproj|c:\\users\\ismae\\source\\repos\\projectagilestorm\\projectagilestorm\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A674CAB3-135B-47D9-A26C-31DB0E992B85}|ProjectAgileStorm\\ProjectAgileStorm.csproj|solutionrelative:projectagilestorm\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RoomCard.razor",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\ProjectAgileStorm\\ProjectAgileStorm\\Components\\Shared\\RoomCard.razor",
+              "RelativeDocumentMoniker": "ProjectAgileStorm\\Components\\Shared\\RoomCard.razor",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\ProjectAgileStorm\\ProjectAgileStorm\\Components\\Shared\\RoomCard.razor",
+              "RelativeToolTip": "ProjectAgileStorm\\Components\\Shared\\RoomCard.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-19T09:38:21.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20260619093422_TablesAgile.cs",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\ProjectAgileStorm\\ProjectAgileStorm\\Data\\Migrations\\20260619093422_TablesAgile.cs",
+              "RelativeDocumentMoniker": "ProjectAgileStorm\\Data\\Migrations\\20260619093422_TablesAgile.cs",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\ProjectAgileStorm\\ProjectAgileStorm\\Data\\Migrations\\20260619093422_TablesAgile.cs",
+              "RelativeToolTip": "ProjectAgileStorm\\Data\\Migrations\\20260619093422_TablesAgile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T09:34:23.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\ProjectAgileStorm\\ProjectAgileStorm\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "ProjectAgileStorm\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\ProjectAgileStorm\\ProjectAgileStorm\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "ProjectAgileStorm\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T09:28:43.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Vote.cs",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\ProjectAgileStorm\\ProjectAgileStorm\\Models\\Vote.cs",
+              "RelativeDocumentMoniker": "ProjectAgileStorm\\Models\\Vote.cs",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\ProjectAgileStorm\\ProjectAgileStorm\\Models\\Vote.cs",
+              "RelativeToolTip": "ProjectAgileStorm\\Models\\Vote.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T09:27:02.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Room.cs",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\ProjectAgileStorm\\ProjectAgileStorm\\Models\\Room.cs",
+              "RelativeDocumentMoniker": "ProjectAgileStorm\\Models\\Room.cs",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\ProjectAgileStorm\\ProjectAgileStorm\\Models\\Room.cs",
+              "RelativeToolTip": "ProjectAgileStorm\\Models\\Room.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T09:20:37.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\ProjectAgileStorm\\ProjectAgileStorm\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "ProjectAgileStorm\\Components\\Pages\\Home.razor",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\ProjectAgileStorm\\ProjectAgileStorm\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "ProjectAgileStorm\\Components\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-19T09:01:42.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TaskItem.cs",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\ProjectAgileStorm\\ProjectAgileStorm\\Models\\TaskItem.cs",
+              "RelativeDocumentMoniker": "ProjectAgileStorm\\Models\\TaskItem.cs",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\ProjectAgileStorm\\ProjectAgileStorm\\Models\\TaskItem.cs",
+              "RelativeToolTip": "ProjectAgileStorm\\Models\\TaskItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T09:24:51.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\ProjectAgileStorm\\ProjectAgileStorm\\Program.cs",
+              "RelativeDocumentMoniker": "ProjectAgileStorm\\Program.cs",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\ProjectAgileStorm\\ProjectAgileStorm\\Program.cs",
+              "RelativeToolTip": "ProjectAgileStorm\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB8AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T09:17:21.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ismae\\source\\repos\\ProjectAgileStorm\\ProjectAgileStorm\\appsettings.json",
+              "RelativeDocumentMoniker": "ProjectAgileStorm\\appsettings.json",
+              "ToolTip": "C:\\Users\\ismae\\source\\repos\\ProjectAgileStorm\\ProjectAgileStorm\\appsettings.json",
+              "RelativeToolTip": "ProjectAgileStorm\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-19T09:02:52.702Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+﻿using Microsoft.Data.SqlClient;
+using System.Data;
+using System.Text;
+using System.Windows;
+using System.Windows.Controls;
+using System.Windows.Data;
+using System.Windows.Documents;
+using System.Windows.Input;
+using System.Windows.Media;
+using System.Windows.Media.Imaging;
+using System.Windows.Navigation;
+using System.Windows.Shapes;
+using System.Globalization;
+
+namespace AppBusinessWPF
+{
+    /// <summary>
+    /// Interaction logic for MainWindow.xaml
+    /// </summary>
+    public partial class MainWindow : Window
+    {
+        private readonly string connectionString = "Server=(localdb)\\MSSQLLocalDB;Database=WPFProject;Trusted_Connection=True;TrustServerCertificate=True;";
+
+        private int idSelected = 0;
+
+        private void WindowLoaded(object sender, RoutedEventArgs e)
+        {
+            using (SqlConnection conn = new SqlConnection(connectionString))
+            {
+                try
+                {
+                    conn.Open();
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show($"Error connecting to database: \n {ex}");
+                    throw;
+                }
+            }
+        }
+
+        public MainWindow()
+        {
+            InitializeComponent();
+            LoadData();
+        }
+
+        private void BtnAddProduct_Click(object sender, RoutedEventArgs e)
+        {
+            //Validate input fields
+            if (string.IsNullOrWhiteSpace(txtName.Text) || string.IsNullOrWhiteSpace(txtPrice.Text))
+            {
+                MessageBox.Show("Please fill in all required fields.");
+                return;
+            }
+
+            // Convert and validate numeric inputs
+            if (!decimal.TryParse(txtPrice.Text, System.Globalization.NumberStyles.Number, CultureInfo.CurrentCulture, out decimal price))
+            {
+                MessageBox.Show("Precio no válido.");
+                return;
+            }
+
+            if (!int.TryParse(txtStock.Text, System.Globalization.NumberStyles.Integer, CultureInfo.CurrentCulture, out int stock))
+            {
+                MessageBox.Show("Stock no válido.");
+                return;
+            }
+
+            //Add product to database
+            try
+            {
+                using (SqlConnection conn = new SqlConnection(connectionString))
+                {
+                    string query = "";
+                    if (idSelected == 0) //id 0 means we are adding a new product, otherwise we are updating an existing product
+                    {
+                        query = "INSERT INTO Products (ProductName, Price, Stock) " +
+                                "VALUES (@ProductName, @Price, @Stock)";
+
+                    }
+                    else
+                    {
+                        query = "UPDATE Products SET ProductName = @ProductName, Price = @Price, Stock = @Stock " +
+                                "WHERE Id = @Id";
+                    }
+
+                    using (SqlCommand cmd = new SqlCommand(query, conn))
+                    {
+                        cmd.Parameters.Add("@ProductName", System.Data.SqlDbType.NVarChar, 200).Value = txtName.Text;
+
+                        var priceParam = cmd.Parameters.Add("@Price", System.Data.SqlDbType.Decimal);
+                        priceParam.Precision = 18; // ajustar según esquema de la base de datos
+                        priceParam.Scale = 2;      // ajustar según esquema de la base de datos
+                        priceParam.Value = price;
+
+                        cmd.Parameters.Add("@Stock", System.Data.SqlDbType.Int).Value = stock;
+
+                        if (idSelected != 0)
+                        {
+                            cmd.Parameters.Add("@Id", System.Data.SqlDbType.Int).Value = idSelected;
+                        }
+
+                        //After saving id, we reset it to 0 to avoid updating the same product again
+                        idSelected = 0;
+
+                        conn.Open();
+                        cmd.ExecuteNonQuery();
+                        conn.Close();
+
+                        MessageBox.Show("Product added/updated successfully!");
+                        ClearForm();
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Error adding product: \n {ex}");
+                throw;
+            }
+        }
+
+        private void ClearForm()
+        {
+            txtName.Clear();
+            txtPrice.Clear();
+            txtStock.Clear();
+            txtName.Focus();
+        }
+
+        private void BtnRead_Click(object sender, RoutedEventArgs e)
+        {
+            LoadData();
+        }
+        private void BtnEdit_Click(object sender, RoutedEventArgs e)
+        {
+            if (dgProducts.SelectedItem == null)
+            {
+                MessageBox.Show("Please select a product to edit.");
+                return;
+            }
+            DataRowView selectedRow = (DataRowView)((Button)e.Source).DataContext;
+            idSelected = Convert.ToInt32(selectedRow["Id"]);
+            txtName.Text = selectedRow["ProductName"].ToString();
+            txtPrice.Text = selectedRow["Price"].ToString();
+            txtStock.Text = selectedRow["Stock"].ToString();
+
+            MainTab.SelectedIndex = 0; //Switch to the first tab (Add/Edit) to edit the selected product
+        }
+        private void BtnRemove_Click(object sender, RoutedEventArgs e)
+        {
+
+        }
+
+        private void LoadData()
+        {
+            try
+            {
+                using (SqlConnection conn = new SqlConnection(connectionString))
+                {
+                    string query = "SELECT Id, ProductName, Price, Stock FROM Products";
+                    SqlDataAdapter adapter = new SqlDataAdapter(query, conn);
+
+                    DataTable dt = new DataTable();
+                    adapter.Fill(dt);
+
+                    System.Diagnostics.Debug.WriteLine("Data loaded successfully: " + dt.Rows.Count + " rows.");
+
+                    dgProducts.ItemsSource = null;
+                    dgProducts.ItemsSource = dt.DefaultView;
+
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Error loading data: \n {ex}");
+                throw;
+            }
+        }
+    }
+}

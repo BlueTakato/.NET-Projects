@@ -1,0 +1,12 @@
+﻿{
+  "Logging": {
+    "ConnectionString": {
+      "DefaultConnection": "Server=(localdb)\\mssqllocaldb;Database=HelpDeskDB;Trusted_Connection=True;MultipleActiveResultSets=true"
+    },
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AllowedHosts": "*"
+}
